@@ -69,7 +69,6 @@
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.{ts,mts,cts}\" \"test/integration/*.mjs\" \"scripts/*.mjs\" \"*.mts\"",
     "build": "tsdown",
     "typecheck": "tsc --noEmit",
-    "prepare": "npm run build",
     "postpublish": "PACKAGE_VERSION=$(cat package.json | grep \\\"version\\\" | head -1 | awk -F: '{ print $2 }' | sed 's/[\",]//g' | tr -d '[[:space:]]') && git tag v$PACKAGE_VERSION && git push --tags"
   },
   "devDependencies": {
